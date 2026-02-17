@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <title>Frontend Mentor | QR code component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution {
+      position: fixed;
+      bottom: 0%;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 11px;
+      text-align: center;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+
+    body {
+      background-color: hsl(212, 45%, 89%);
+      width: 90vw;
+      height: 90vh;
+      box-sizing: border-box;
+      font-family: 'Outfit', sans-serif;
+    }
+
+    .card {
+      width: 18rem;
+      background-color: white;
+      border-radius: 25px;
+      padding: 1em;
+      margin-bottom: 2em;
+    }
+
+    .design {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+
+    .content {
+      text-align: center;
+      width: 90%;
+      margin: auto;
+    }
+
+    .content>.heading {
+      font-weight: 700;
+      font-size: 22px;
+    }
+
+    .content>.details {
+      color: grey;
+      font-weight: 400;
+      font-size: 15px;
+    }
+
+    .img {
+      max-width: 100%;
+      height: 70%;
+      display: block;
+      border-radius: 25px;
+    }
+
+    @media screen and (min-width: 1440px) {
+      .card{
+        width: 16vw;
+      }
+      .content {
+        width: 82%;
+      }
+
+      .content > .details {
+        width: 98%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="card design">
+    <img src="images/image-qr-code.png" alt="QR Code" class="img">
+    <div class="content">
+      <h1 class="heading">Improve your front-end skills by building projects</h1>
+      <p class="details">Scan the QR code to visit Frontend Mentor and take your coding skills to the next level.</p>
+    </div>
+  </main>
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>.
+    Coded by <a href="https://manishbadgotra.github.io">Manish Sharma</a>.
+  </div>
+</body>
+
+</html>
